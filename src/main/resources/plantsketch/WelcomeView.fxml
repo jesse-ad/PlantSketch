@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.effect.Blend?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" spacing="20.0" stylesheets="@styles.css" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="plantsketch.WelcomeController">
+   <children>
+      <HBox alignment="CENTER" prefHeight="69.0" prefWidth="560.0">
+         <children>
+            <Label prefHeight="80.0" prefWidth="316.0" text="PlantSketch" textFill="#5a9a43">
+               <font>
+                  <Font name="Lobster Regular" size="64.0" />
+               </font>
+            </Label>
+         </children>
+      </HBox>
+      <Label alignment="TOP_LEFT" contentDisplay="TOP" prefHeight="52.0" prefWidth="280.0" text="Create and visualize plant ecosystems." textFill="#445b3e">
+         <font>
+            <Font name="Lucida Grande Bold" size="14.0" />
+         </font></Label>
+      <VBox alignment="CENTER" prefHeight="93.0" prefWidth="600.0" spacing="10.0">
+         <children>
+            <Button fx:id="newProjectButton" mnemonicParsing="false" onAction="#handleNewProject" prefHeight="35.0" prefWidth="160.0" text="Create New Project">
+               <effect>
+                  <Blend />
+               </effect>
+               <font>
+                  <Font name="Helvetica Neue Bold" size="13.0" />
+               </font></Button>
+         </children>
+      </VBox>
+      <Pane />
+   </children>
+   <padding>
+      <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+   </padding>
+</VBox>

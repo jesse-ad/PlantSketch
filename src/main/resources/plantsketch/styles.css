@@ -1,0 +1,38 @@
+.button {
+    -fx-background-color: #ffffff;   
+    -fx-background-radius: 30;        
+    -fx-text-fill: rgb(65, 99, 46);            
+
+    /* Subtle shadow to make button look clickable */
+    -fx-effect: dropshadow(
+        gaussian,     /* shadow type */
+        rgba(0,0,0,0.25), /* shadow color, black at 25% opacity */
+        5,            /* radius/blur */
+        0.1,          /* spread */
+        0, 2          /* offsetX, offsetY */
+    );
+}
+.text-field {
+    -fx-background-color: #ffffff;   /* Background color */
+    -fx-background-radius: 15;       /* Rounded corners */
+    -fx-border-radius: 0;           /* Match border to background radius */
+    -fx-border-color: #41632E;       /* Optional border color */
+    -fx-border-width: 0;             /* Optional border width */
+    -fx-padding: 5 10 5 10;          /* Optional padding inside the textfield */
+}
+
+.root {
+    -fx-background-image: url("bck.png");
+    -fx-background-repeat: no-repeat;   /* prevents tiling */
+        -fx-background-size: 70%;      
+    -fx-background-position: center center;
+    -fx-background-color: rgb(255, 255, 255);        /* optional: fills the empty space */
+}
+
+
+
+
+
+
+
+

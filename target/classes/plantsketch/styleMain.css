@@ -1,0 +1,191 @@
+.root {
+    -fx-background-image: url("newMAIN.png");
+    -fx-background-repeat: no-repeat;   /* prevents tiling */
+    -fx-background-size: stretch;      
+    -fx-background-position: center center;
+}
+.side-pane {
+    /* Set a hard maximum width (adjust the value as needed) */
+    -fx-max-width: 200px; 
+    /* Set a preferred width to maintain a good default size */
+
+}
+.anchor-pane {
+    -fx-background-color: #f1ffee; 
+}
+
+.scroll-pane {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-max-width: 200px;
+}
+
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+#detailsPane {
+    -fx-background-image: url("newMAIN.png");
+    -fx-background-repeat: no-repeat;   /* prevents tiling */
+    -fx-background-size: stretch;      
+    -fx-background-position: center center;
+    -fx-max-width: 200px;
+    
+} 
+.label {
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+     -fx-text-fill: #000000; /* Dark Slate Blue color */
+}
+.label.header {
+    -fx-font-family: "Segoe UI", "Inter", sans-serif;
+    -fx-font-size: 20px;
+    -fx-text-fill: #FFFFFF; /* Dark Slate Blue color */
+    -fx-font-weight: bold;
+    -fx-padding: 0 0 5px 0; /* Add bottom padding */
+    -fx-font-weight: bold;
+}
+.section-box {
+    -fx-background-color: #FFFFFF; /* White background for the card */
+    -fx-background-radius: 8px;    /* Rounded corners */
+    -fx-border-radius: 8px;
+    -fx-font-weight: bold;
+    -fx-padding: 15px;
+    /* Subtle flat shadow for modern lift effect */
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.08), 10, 0.0, 0, 3);
+    -fx-spacing: 8px;
+    -fx-border-width: 1px;
+    -fx-border-color: #e0e0e0; /* Very light border */
+}
+
+/*- Drop-down menus-*/
+.combo-box {
+    -fx-background-color: #FFFFFF;
+  
+ 
+    
+    -fx-background-radius: 10px;
+    -fx-min-height: 30px;
+}
+.combo-box .list-cell {
+    -fx-background-color: #FFFFFF;
+    -fx-text-fill: #000000;
+    -fx-padding: 5px 10px;
+}
+.combo-box .list-cell:filled:hover {
+    -fx-background-color: #E8F5E9; /* Light subtle hover */
+}
+.combo-box .list-cell:filled:selected {
+    -fx-background-color: #9eb765; /* Modern Green highlight */
+    -fx-text-fill: white;
+}
+.combo-box .arrow {
+    -fx-background-color: #183f1b;
+}
+.check-box {
+    -fx-text-fill: #37474F;
+}
+
+.combo-box .text-field {
+    -fx-background-color: #FFFFFF; /* White background for the input area */
+    /* Only round the left side to meet the arrow button flush */
+    -fx-background-radius: 10px 0 0 10px; 
+    -fx-border-width: 0; /* Remove explicit border */
+    -fx-background-insets: 0; /* FIX: Removes internal spaci
+}
+
+.check-box .box {
+    -fx-background-color: white;
+    -fx-border-color: #90A4AE; /* Medium gray border */
+    -fx-border-radius: 4px;
+    -fx-background-radius: 4px;
+    -fx-border-width: 1.5px;
+}
+
+.check-box:selected .box {
+    -fx-background-color: #e1921a; /* Blue filled box when checked */
+    -fx-border-color: #e1921a;
+}
+
+.check-box:selected .mark {
+    -fx-background-color: white; /* White checkmark */
+}
+.text-field {
+    -fx-background-color: white;
+    -fx-background-radius: 6px;
+    -fx-border-color: #CFD8DC;
+    -fx-border-radius: 6px;
+    -fx-border-width: 1px; 
+    -fx-padding: 5px 8px;
+    -fx-text-fill: #37474F;
+}
+
+.text-field:focused {
+    -fx-border-color: #576f1f;
+    -fx-border-width: 2px;
+}
+
+/* --- Sliders --- */
+.slider .track {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 3px;
+    -fx-pref-height: 6px;
+}
+
+.slider .thumb {
+    -fx-background-color: #e1921a; /* Blue filled box when checked */
+    -fx-background-radius: 8px;
+    -fx-pref-height: 16px;
+    -fx-pref-width: 16px;
+}
+.button {
+    -fx-background-color: #ffffff;   
+    -fx-background-radius: 30;        
+    -fx-text-fill: rgb(65, 99, 46);            
+
+    /* Subtle shadow to make button look clickable */
+    -fx-effect: dropshadow(
+        gaussian,     /* shadow type */
+        rgba(0,0,0,0.25), /* shadow color, black at 25% opacity */
+        5,            /* radius/blur */
+        0.1,          /* spread */
+        0, 2          /* offsetX, offsetY */
+    );
+}
+/* Swatch base */
+.swatch {
+    -fx-min-width: 16px;
+    -fx-min-height: 16px;
+    -fx-max-width: 16px;
+    -fx-max-height: 16px;
+    -fx-background-radius: 3;
+    -fx-border-color: rgb(179, 177, 177);
+    -fx-border-width: 1;
+    -fx-margin-right: 5;
+}
+
+/* Species colors */
+.swatch-boxwood {
+    -fx-background-color: cyan;
+}
+
+.swatch-snowymespilus {
+    -fx-background-color: yellow;
+}
+
+.swatch-mountainpine {
+    -fx-background-color: blue;
+}
+.swatch-silverfir {
+    -fx-background-color: magenta;
+}
+
+.swatch-silverbirch {
+    -fx-background-color: red;
+}
+.swatch-sessileoak {
+    -fx-background-color: orange;
+}
+.swatch-europeanbeech {
+    -fx-background-color: green;
+}
+

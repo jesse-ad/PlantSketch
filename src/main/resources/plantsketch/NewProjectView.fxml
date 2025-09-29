@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox alignment="CENTER" maxHeight="-Infinity" maxWidth="0.0" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" spacing="20.0" stylesheets="@style_2.css" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="plantsketch.NewProjectController">
+   <children>
+      <Label prefHeight="37.0" prefWidth="268.0" text="New Project Settings">
+         <font>
+            <Font name="System Bold" size="25.0" />
+         </font>
+      </Label>
+      <GridPane hgap="10.0" vgap="10.0">
+        <columnConstraints>
+          <ColumnConstraints halignment="RIGHT" hgrow="SOMETIMES" minWidth="10.0" prefWidth="120.0" />
+          <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints />
+        </columnConstraints>
+        <rowConstraints>
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+        </rowConstraints>
+         <children>
+            <Label prefHeight="20.0" prefWidth="182.0" text="Data Folder:">
+               <font>
+                  <Font name="SansSerif Bold" size="17.0" />
+               </font></Label>
+            <Label prefHeight="17.0" prefWidth="184.0" text="Number of Plants:" GridPane.rowIndex="1">
+               <font>
+                  <Font name="SansSerif Bold" size="17.0" />
+               </font></Label>
+            <Label prefHeight="17.0" prefWidth="184.0" text="Maximum Age:" GridPane.rowIndex="2">
+               <font>
+                  <Font name="SansSerif Bold" size="17.0" />
+               </font></Label>
+            <HBox spacing="5.0" GridPane.columnIndex="1">
+               <children>
+                  <TextField fx:id="folderPathField" editable="false" maxWidth="200.0" prefHeight="26.0" prefWidth="126.0" promptText="Select a folder..." HBox.hgrow="ALWAYS" />
+                  <Button mnemonicParsing="false" onAction="#handleBrowse" prefHeight="25.0" prefWidth="71.0" text="Browse..." textFill="#5b7c3c">
+                     <font>
+                        <Font name="Helvetica Neue Bold" size="12.0" />
+                     </font></Button>
+               </children>
+            </HBox>
+            <TextField fx:id="numPlantsField" maxWidth="80.0" prefHeight="36.0" prefWidth="76.0" text="1500" GridPane.columnIndex="1" GridPane.rowIndex="1">
+               <font>
+                  <Font size="15.0" />
+               </font></TextField>
+            <TextField fx:id="maxAgeField" maxWidth="81.0" prefHeight="30.0" prefWidth="81.0" text="100" GridPane.columnIndex="1" GridPane.rowIndex="2">
+               <font>
+                  <Font name="ITFDevanagari-Book" size="15.0" />
+               </font></TextField>
+         </children>
+      </GridPane>
+      <HBox alignment="CENTER" prefHeight="51.0" prefWidth="560.0" spacing="20.0">
+         <children>
+            <Button fx:id="backButton" mnemonicParsing="false" onAction="#handleBack" prefHeight="32.0" prefWidth="86.0" text="Back">
+               <font>
+                  <Font name="Helvetica Neue Bold" size="16.0" />
+               </font></Button>
+            <Button fx:id="startButton" mnemonicParsing="false" onAction="#handleStartSimulation" prefHeight="33.0" prefWidth="156.0" text="Start Simulation">
+               <font>
+                  <Font name="Helvetica Neue Bold" size="16.0" />
+               </font></Button>
+         </children>
+      </HBox>
+   </children>
+   <padding>
+      <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+   </padding>
+</VBox>
